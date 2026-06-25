@@ -21,7 +21,7 @@
 
 <img align="right" alt="Coding GIF" width="360" src="https://cdn.dribbble.com/users/1162077/screenshots/3848914/programmer.gif"/>
 
-- 🎓 &nbsp;**B.Tech in Computer Science** from **JNTUK**, Hyderabad
+- 🎓 &nbsp;**B.Tech in Computer Science** from **JNTUK**, Kakinada
 - 💼 &nbsp;**Fresher | Full Stack Developer** actively seeking opportunities
 - 🌍 &nbsp;Based in **Hyderabad, India** 🇮🇳
 - 🚀 &nbsp;Passionate about building **scalable, impactful web applications**
